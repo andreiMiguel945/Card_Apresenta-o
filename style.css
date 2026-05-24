@@ -1,0 +1,48 @@
+body{
+    background-color: #cccaca;
+    font-family: Arial, sans-serif;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+.card{
+    background-color: #fff;
+    width: 370px;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 10px 20px 15px rgba(255, 0, 0, 0.1);
+}
+.nome{
+    font-family: Georgia, sans-serif;
+}
+.cargo{
+    font-family: 'Courier New', Courier, monospace, serif;
+    color: #0990ff;    
+}
+
+.botao{
+    width: 30%;
+    height: 30%;
+    background-color: #0990ff;
+    color:#fff;
+    display: block;
+    margin: 0 auto;
+    cursor: pointer;
+    border-color: transparent;
+}
+.botao:hover{
+    background-color: #e60101;
+    transform: scale(1.05);
+}
+.foto{
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto 30px auto;
+    box-shadow: 0 10px 8px rgba(0, 0, 0, 0.1);
+    border: 5px solid #b63434;
+}
